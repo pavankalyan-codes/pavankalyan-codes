@@ -1,11 +1,10 @@
+# Hi 👋, I'm Pavan Kalyan Chelama
+
 <h1 align="center">Hi 👋, I'm Pavan Kalyan Chelama</h1>
-<h3 align="center">
-Full-Stack Software Engineer | .NET Core • Angular • Azure
-</h3>
+<h3 align="center">Senior Software Engineer | Full-Stack Development | Java & Spring Boot | .NET | Angular | Azure</h3>
 
 <p align="center">
-I design and build scalable, high-performance web applications with a strong focus on clean architecture, 
-maintainability, and real-world business impact.
+  Designing and building scalable, resilient, cloud-native applications through strong software architecture, modern engineering practices, and full-stack development.
 </p>
 
 <p align="left">
@@ -16,43 +15,47 @@ maintainability, and real-world business impact.
 
 ### 🚀 About Me
 
-- 💻 **Full-Stack Developer** specializing in **.NET Core & Angular**
-- 🧠 Strong experience in **REST APIs, Microservices, and Clean Architecture**
-- ☁️ Hands-on with **Azure**, CI/CD, and cloud-native deployments
-- 🌱 Currently learning **gRPC & distributed systems**
-- ✍️ I write technical articles and explain complex topics in simple terms
+- 💻 **Senior Software Engineer** focused on full-stack and backend engineering.
+- ☕ Experienced in **Java, Spring Boot, C#, .NET Core, and ASP.NET Core**.
+- 🅰️ Building modern, responsive applications using **Angular and TypeScript**.
+- 🏗️ Designing scalable systems using **Microservices, REST APIs, Event-Driven Architecture, and Distributed Systems**.
+- ☁️ Experienced in **Microsoft Azure, Kubernetes, Docker, and CI/CD automation**.
+- 🤖 Exploring AI-powered applications through **RAG, LLM integrations, and Vector Search**.
+- 🧠 Passionate about clean architecture, system design, performance optimization, and engineering excellence.
 
 ---
 
-### 🔭 What I’m Working On
+### 🔭 What I'm Working On
 
-- 🌱 Exploring **gRPC, performance optimization, and backend scalability**
-- 👨‍💻 Building and maintaining production-grade **enterprise applications**
-- 🧪 Improving testability using **unit & integration testing**
+- 🏗️ Designing scalable, cloud-native enterprise applications.
+- ⚙️ Building backend services and distributed systems using Java/Spring Boot and .NET.
+- 🔗 Developing microservices, asynchronous workflows, and API integrations.
+- 🤖 Integrating RAG and LLM capabilities into enterprise applications.
+- 🧪 Improving software quality through automated testing and maintainable architecture.
 
 ---
 
 ### 💬 Ask Me About
 
-**.NET Core, C#, ASP.NET APIs, Angular, TypeScript, JavaScript, HTML, CSS, Node.js, SQL, Core Java**
+**Java, Spring Boot, C#, .NET Core, ASP.NET Core, Angular, TypeScript, REST APIs, Microservices, System Design, Azure, Kubernetes, Docker, RAG, LLM Integrations, and Distributed Systems.**
 
 ---
 
 ### 🌐 Portfolio & Writing
 
-- 👨‍💻 Projects:  
+- 👨‍💻 **Portfolio:**  
   👉 https://pavankalyan-codes.github.io/
 
-- 📝 Articles on Medium:  
+- 📝 **Technical Articles:**  
   👉 https://pavankalyan-c.medium.com/
 
-- 📄 Resume:  
+- 📄 **Resume:**  
   👉 https://pavankalyan-codes.github.io/assets/PavanKalyanC_Resume.pdf
 
-- 📫 Email:  
+- 📫 **Email:**  
   **pavankalyan141640@gmail.com**
 
-- ⚡ Fun fact: **I debug better after coffee ☕**
+- ⚡ **Fun fact:** I enjoy turning complex engineering problems into simple, scalable solutions.
 
 ---
 
@@ -83,26 +86,38 @@ maintainability, and real-world business impact.
 
 ### 🛠️ Tech Stack
 
-**Backend**
-- .NET Core / ASP.NET Core
-- C#, REST APIs, gRPC
-- Entity Framework Core
-- SQL Server, MySQL, MongoDB
+**Backend Engineering**
+- Java, Spring Boot, Spring Framework
+- C#, .NET Core, ASP.NET Core
+- REST APIs, Microservices, gRPC
+- Background Processing, Event-Driven Architecture
 
-**Frontend**
-- Angular, TypeScript
-- JavaScript, HTML5, CSS3, SCSS
-- Bootstrap
+**Frontend Engineering**
+- Angular, TypeScript, JavaScript
+- HTML5, CSS3, SCSS, Bootstrap
 
 **Cloud & DevOps**
-- Microsoft Azure
-- Docker, CI/CD
-- Git, GitHub Actions
+- Microsoft Azure, Azure Kubernetes Service (AKS)
+- Docker, Kubernetes
+- Azure DevOps, CI/CD Pipelines
+- Azure Service Bus, Azure Functions, API Management
 
-**Testing & Tools**
-- Postman, Jasmine, Karma
-- Node.js, Express
-- Linux, Bash
+**Databases & Messaging**
+- Azure SQL, SQL Server
+- Cosmos DB, MongoDB
+- Relational and NoSQL Data Modeling
+- Asynchronous Messaging and Event Processing
+
+**AI & Emerging Technologies**
+- Retrieval-Augmented Generation (RAG)
+- Large Language Model (LLM) Integrations
+- LLaMA, DeepSeek, Vector Search
+- GitHub Copilot, Claude Code, Codex
+
+**Testing & Engineering Tools**
+- NUnit, Moq, Unit & Integration Testing
+- Git, GitHub, Postman
+- Clean Architecture, SOLID Principles
 
 ---
 
